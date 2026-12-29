@@ -11,31 +11,24 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="theme-color" content="#07111f" />
     <title>Zone Infinity</title>
-    <meta
-      name="description"
-      content="A 2D pixel-art top-down action RPG optimized for iPad landscape touch screens. Battle across shifting biomes and endless Infinity Space."
-    />
-    <meta property="og:title" content="Zone Infinity" />
-    <meta
-      property="og:description"
-      content="A 2D pixel-art top-down action RPG optimized for iPad landscape touch screens. Battle across shifting biomes and endless Infinity Space."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <script
-      src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"
-      async
-      crossorigin="anonymous"
-    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   </head>
-  <body>
+  <body style="background:#07111f;color:#fff;margin:0;">
     <div id="root"></div>
+    <script>
+      window.addEventListener('error', function(e) {
+        var r = document.getElementById('root');
+        if (r && !r.innerHTML.trim()) {
+          r.innerHTML = '<pre style="padding:20px;color:#ff6b6b;white-space:pre-wrap;">' + (e.message || 'Startup Error') + '</pre>';
+        }
+      });
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
