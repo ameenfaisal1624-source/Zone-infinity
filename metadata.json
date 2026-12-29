@@ -1,0 +1,6 @@
+{
+  "name": "Zone Infinity",
+  "description": "A 2D pixel-art top-down action RPG optimized for iPad landscape touch screens. Battle through Glacier Outpost, Obsidian Ruins, Solar Core, and endless Infinity Space to collect zone-scaled Cryogons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
